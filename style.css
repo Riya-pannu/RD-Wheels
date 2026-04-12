@@ -132,7 +132,7 @@ nav a.active::after {
   text-align: center;
   padding: 120px 6%;
   position: relative;
-  background: url('images/bg.jfif') center/cover no-repeat;
+  background: url('bg.jfif') center/cover no-repeat;
 }
 
 .hero-overlay {
